@@ -1,0 +1,17 @@
+@forward '../../../@core/scss/template/libs/vuetify/variables' with (
+	$body-font-family: (
+		'Noto Sans',
+		sans-serif,
+		-apple-system,
+		blinkmacsystemfont,
+		'Segoe UI',
+		roboto,
+		'Helvetica Neue',
+		arial,
+		sans-serif,
+		'Apple Color Emoji',
+		'Segoe UI Emoji',
+		'Segoe UI Symbol',
+		'Roboto Mono',
+	)
+);
